@@ -1,0 +1,1 @@
+This Languages list is compiled for the use of Sarvati. creator of language.
